@@ -1,11 +1,11 @@
 ## How to perform a release
 
 -   [Prepare for a final
-    release](SpecRelease/PrepForRelease "wikilink")
+    release](MicroProfile/PrepForRelease "wikilink")
     -   Check that your future delivery meets the [Specification
         Delivery Checklist](SpecChecklist "wikilink")
 -   [How to perform a
-    release](SpecRelease/Release "wikilink")
+    release](MicroProfile/Release "wikilink")
 
 ## Eclipse Release Process
 
