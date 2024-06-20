@@ -3,7 +3,7 @@
 -   [Prepare for a final
     release](../PrepForRelease "wikilink")
     -   Check that your future delivery meets the [Specification
-        Delivery Checklist](SpecChecklist "wikilink")
+        Delivery Checklist](../SpecChecklist "wikilink")
 -   [How to perform a
     release](../Release "wikilink")
 
