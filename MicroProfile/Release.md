@@ -225,7 +225,7 @@ Group to perform a final release
         earlier for being at least two weeks away, as you need to give
         Eclipse Foundation sufficient time to carray out IP and other
         checks.
-    6.  Follow the instruction on the Specification Review issue to send
+    6.  Follow the instruction on the Specification Review issue in the [MicroProfile-WG repo](https://github.com/microprofile/microprofile-wg/) to send
         an email to PMC for PMC approval. You normally can get an
         approval with 1-2 days. If you are not already a member of the
         technology-pmc and microprofile-wg mailing lists, [sign
