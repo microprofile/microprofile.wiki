@@ -255,8 +255,7 @@ Group to perform a final release
         successfully.
     9.  After the ballot is concluded the result will be posted to
         microprofile-wg mailing list.
-    10. EMO will approve the release on the date mentioned on the
-        bugzilla.
+    10. EMO will approve the release on the date mentioned on the release review issue.
     11. Once EMO approves, you can then log back to Sonatype and click
         on \`Release\` button to release the artifacts to Maven central.
     12. Post Release proces. Go to [MicroProfile Releases Jenkins
