@@ -20,7 +20,7 @@ MicroProfile is a sub-project of the Technology Project.
         (Jenkins)](Continuous_Integration "wikilink")
 -   [Articles](Articles "wikilink")
 -   [Conference Presentations](Presentations "wikilink")
--   [Committer Representative Role Description]
+-   [Committer Representative Role Description](Committer-Representative-Role-Description "wikilink")
 
 </td>
 <td valign="top">
