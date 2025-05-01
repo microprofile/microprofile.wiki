@@ -1,6 +1,6 @@
 # How to perform a release
-
-## Plan Review
+Follow the following steps:
+## Step 1: Plan Review
 
 Any major or minor release must first perform a plan review.
 
@@ -19,7 +19,7 @@ Any major or minor release must first perform a plan review.
     2.  After the ballot is concluded the result will be posted to
         microprofile-wg mailing list.
 
-## Pre-Release Review Steps
+## Step 2: Pre-Release Review Steps
 
 1.  Spec release creation
     -   Verify a [spec
@@ -79,7 +79,7 @@ Any major or minor release must first perform a plan review.
     this
     [instruction](https://wiki.eclipse.org/ReleaseNotes)
 
-### Milestone or Release Candidates or Micro Release
+### Step 3: Milestone or Release Candidates or Micro Release
 
 1.  Go to [MicroProfile Releases Jenkins
     job](https://ci.eclipse.org/microprofile/view/Release/job/MicroProfile%20Releases/),
@@ -173,7 +173,7 @@ Any major or minor release must first perform a plan review.
     [1](https://github.com/eclipse/microprofile-marketing/wiki/Marketing-Release-Process)
     procedure.
 
-### Major or Minor Final Releases
+### Step 4: Major or Minor Final Releases
 
 You must follow the following steps defined by MicroProfile Working
 Group to perform a final release
