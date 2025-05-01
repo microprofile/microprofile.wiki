@@ -233,8 +233,8 @@ Group to perform a final release
 ## Micro Release
 For micro release, only step 2 is needed.
 
-Additional info for the Platform release:
-## Review Steps (**for Platform release only**)
+## Additional info for the Platform release:
+### Review Steps (**for Platform release only**)
 
 1.  Spec release creation
     -   Verify a [spec
