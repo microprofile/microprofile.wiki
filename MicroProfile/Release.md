@@ -1,15 +1,20 @@
-# How to perform a release
-Follow the following steps:
-## Step 1: Plan Review
+#  Standard Release process under MicroProfile Working Group
 
-Any major or minor release must first perform a plan review.
+## Minor or Major release
+The following step 1, 2 and 3 must be followed.
 
-1.  A Plan Review has been created under the [MicroProfile WG
+### Step 1: Plan Review
+1.  Create Component Release Record to document what release you are
+    planning to perform (See
+    [here](https://projects.eclipse.org/projects/technology.microprofile/releases/config-2.0)
+    for Config 2.0 Release Record)
+
+2. A Plan Review has been created under the [MicroProfile WG
     repo](https://github.com/microprofile/microprofile-wg) (see [an
     example](https://github.com/microprofile/microprofile-wg/pull/165))
     for each new or update spec, which lists the updated or new features
     in this release.
-2.  The spec team contacts a MicroProfile Working Group memeber to start
+3.  The spec team contacts a MicroProfile Working Group memeber to start
     a ballot (detailed below). Alternatively, send an email to
     microprofile-wg@eclipse.org to ask for a volunteer.
     1.  (Steering Committee Member) Send an email to MicroProfile WG to
@@ -19,69 +24,11 @@ Any major or minor release must first perform a plan review.
     2.  After the ballot is concluded the result will be posted to
         microprofile-wg mailing list.
 
-## Step 2: Pre-Release Review Steps
 
-1.  Spec release creation
-    -   Verify a [spec
-        release](https://projects.eclipse.org/projects/technology.microprofile)
-        has been created for each new or update spec.
-    -   For missing spec releases, notify spec teams by logging a github
-        issue on that project and, if time-sensitive, contacting
-        directly.
-2.  In [MicroProfile project
-    source](https://github.com/eclipse/microprofile)
-    -   NOTE: The build process will update the pom.xml
-        <version>X.Y-SNAPSHOT</version> tags automatically, so do not
-        manually change these.
-    -   Verify pom.xml has been updated with new spec dependencies (when
-        a new specification is added). Spec teams should provide this,
-        but worth the double-check.
-    -   Verify pom.xml has updated spec version numbers in the
-        properties section. Spec teams should update this, but worth the
-        double-check.
-    -   Verify architecture.adoc is updated with new specs and updated
-        version numbers
-    -   Verify required-apis.adoc is updated with new specs and updated
-        version numbers
-    -   Verify README.adoc is up-to-date with example POM file version
-        number and any other spec changes.
-    -   Verify copyright dates have been updated in all *changed* files
-        that mention these.
-    -   Verify spec release pages contain a release text including
-        incompatible changes and feature changes, linking to the
-        "Changelog" section at a minimum.
-3.  Test build locally
-    -   [MicroProfile Clone the
-        project](https://github.com/eclipse/microprofile) and build
-        locally before executing a release (mvn clean verify)
-    -   Look at log output. Even without errors, there may be warnings
-        (improper javadoc annotations, etc). Notify spec teams by
-        logging a GitHub issue on that project and, if time-sensitive,
-        contacting directly. A RC (release candidate) will catch these
-        early so they will not be as time-sensitive.
-    -   Verify proper MP spec PDF and HTML have been generated.
-4.  Platform releases require that the Marketing committee be notified
-    at least two weeks in advance. This will kick off microprofile.io
-    site updates, updated presentation, etc. This is done by opening a
-    [marketing GitHub
-    issue](https://github.com/eclipse/microprofile-marketing/issues)
-    noting the release date. If major/minor updates to component
-    specifications include notable features, it is optional to create a
-    marketing issue so tweets can be published to notify the community.
+### Step 2: Create a Release Candidate
 
-## Standard Release process under MicroProfile Working Group
-
-1.  Create Component Release Record to document what release you are
-    planning to perform (See
-    [here](https://projects.eclipse.org/projects/technology.microprofile/releases/config-2.0)
-    for Config 2.0 Release Record)
-2.  Ensure to create a Release Notes section on the spec by following
-    this
-    [instruction](https://wiki.eclipse.org/ReleaseNotes)
-
-### Step 3: Milestone or Release Candidates or Micro Release
-
-1.  Go to [MicroProfile Releases Jenkins
+1.  After spec changes have been done, ensure a Release Note section was created to document the changes.
+2. Go to [MicroProfile Releases Jenkins
     job](https://ci.eclipse.org/microprofile/view/Release/job/MicroProfile%20Releases/),
     login with your Eclipse ID, and select *Build with Parameters*. This
     job builds artifacts, specification documents, and creates staging
@@ -107,7 +54,7 @@ Any major or minor release must first perform a plan review.
 
     1.  Example:
         <https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1384/,https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1385/>
-2.  If this is your first Jenkins build for your component, you may need
+3.  If this is your first Jenkins build for your component, you may need
     to debug your configuration to get a successful build. You may need
     to examine your build/console output and you may need to adjust your
     pom.xml to get the proper configuration. Check out [this githib
@@ -120,7 +67,7 @@ Any major or minor release must first perform a plan review.
     been pushed to GitHub you will need to delete the created tag and
     remove the release commits (force push) before running the release
     job again.
-3.  Once the build succeeds...
+4.  Once the build succeeds...
     1.  (recommended) Smoke test the release by building a project that
         depends on it. To do this, you'll need to temporarily add the
         staging repository for the release to that projects repositories
@@ -166,14 +113,14 @@ Any major or minor release must first perform a plan review.
         -   Click Publish to make the release available for reviewing.
             (You can leave it in Draft state until you are happy with
             the presentation.)
-4.  Announce the Release Candidate on the [mailing
+5.  Announce the Release Candidate on the [mailing
     list](https://groups.google.com/forum/#!forum/microprofile).
-5.  If this is the platform release, you need to engage marketing team
+6.  If this is the platform release, you need to engage marketing team
     by following
     [1](https://github.com/eclipse/microprofile-marketing/wiki/Marketing-Release-Process)
     procedure.
 
-### Step 4: Major or Minor Final Releases
+### Step 3: Major or Minor Final Releases
 
 You must follow the following steps defined by MicroProfile Working
 Group to perform a final release
@@ -283,5 +230,61 @@ Group to perform a final release
             the presentation.)
     14. Get in touch with Marketing to engage on the exposure being
         prepared for this release
+## Micro Release
+For micro release, only step 2 is needed.
+
+Additional info for the Platform release:
+## Review Steps (**for Platform release only**)
+
+1.  Spec release creation
+    -   Verify a [spec
+        release](https://projects.eclipse.org/projects/technology.microprofile)
+        has been created for each new or update spec.
+    -   For missing spec releases, notify spec teams by logging a github
+        issue on that project and, if time-sensitive, contacting
+        directly.
+    -   Ensure to create a Release Notes section on the spec to document the changes.
+2.  In [MicroProfile project
+    source](https://github.com/microprofile/microprofile)
+    -   NOTE: The build process will update the pom.xml
+        <version>X.Y-SNAPSHOT</version> tags automatically, so do not
+        manually change these.
+    -   Verify pom.xml has been updated with new spec dependencies (when
+        a new specification is added). Spec teams should provide this,
+        but worth the double-check.
+    -   Verify pom.xml has updated spec version numbers in the
+        properties section. Spec teams should update this, but worth the
+        double-check.
+    -   Verify architecture.adoc is updated with new specs and updated
+        version numbers
+    -   Verify required-apis.adoc is updated with new specs and updated
+        version numbers
+    -   Verify README.adoc is up-to-date with example POM file version
+        number and any other spec changes.
+    -   Verify copyright dates have been updated in all *changed* files
+        that mention these.
+    -   Verify spec release pages contain a release text including
+        incompatible changes and feature changes, linking to the
+        "Changelog" section at a minimum.
+3.  Test build locally
+    -   [MicroProfile Clone the
+        project](https://github.com/eclipse/microprofile) and build
+        locally before executing a release (mvn clean verify)
+    -   Look at log output. Even without errors, there may be warnings
+        (improper javadoc annotations, etc). Notify spec teams by
+        logging a GitHub issue on that project and, if time-sensitive,
+        contacting directly. A RC (release candidate) will catch these
+        early so they will not be as time-sensitive.
+    -   Verify proper MP spec PDF and HTML have been generated.
+4.  Platform releases require that the Marketing committee be notified
+    at least two weeks in advance. This will kick off microprofile.io
+    site updates, updated presentation, etc. This is done by opening a
+    [marketing GitHub
+    issue](https://github.com/eclipse/microprofile-marketing/issues)
+    noting the release date. If major/minor updates to component
+    specifications include notable features, it is optional to create a
+    marketing issue so tweets can be published to notify the community.
+
+
 
 [Category:MicroProfile](Category:MicroProfile "wikilink")
