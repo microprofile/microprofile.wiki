@@ -25,7 +25,7 @@ The following step 1, 2 and 3 must be followed.
         microprofile-wg mailing list.
 
 
-### Step 2: Create a Release Candidate
+### Step 2: Create a Release Candidate [TO BE UPDATED]
 
 1.  After spec changes have been done, ensure a Release Note section was created to document the changes.
 2. Go to [MicroProfile Releases Jenkins
