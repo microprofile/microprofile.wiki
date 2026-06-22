@@ -25,7 +25,7 @@ The following step 1, 2 and 3 must be followed.
         microprofile-wg mailing list.
 
 
-### Step 2: Create a Release Candidate [TO BE UPDATED]
+### Step 2: Create a Release Candidate 
 
 1.  After spec changes have been done, ensure a Release Note section was created to document the changes.
 2. Go to [MicroProfile Releases Jenkins
@@ -120,7 +120,7 @@ The following step 1, 2 and 3 must be followed.
     [1](https://github.com/eclipse/microprofile-marketing/wiki/Marketing-Release-Process)
     procedure.
 
-### Step 3: Major or Minor Final Releases
+### Step 3: Major or Minor Final Releases [TO BE UPDATED]
 
 You must follow the following steps defined by MicroProfile Working
 Group to perform a final release
