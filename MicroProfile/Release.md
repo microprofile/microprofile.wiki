@@ -75,7 +75,7 @@ The following step 1, 2 and 3 must be followed.
         Sonatype Nexus Repository Manager, it will have a URL like
         [`https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1126`](https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1126),
         though this URL will be different for each release.
-    2.  Release the staging repository to Maven central
+    2.  **[No longer needed] **Release the staging repository to Maven central
         -   Login to [Sonatype](https://oss.sonatype.org/). On the left
             hand side, select \[Staging Repositories\].
         -   On that tab, search for "org.eclipse.microprofile".
