@@ -120,7 +120,7 @@ The following step 1, 2 and 3 must be followed.
     [1](https://github.com/eclipse/microprofile-marketing/wiki/Marketing-Release-Process)
     procedure.
 
-### Step 3: Major or Minor Final Releases [TO BE UPDATED]
+### Step 3: Major or Minor Final Releases 
 
 You must follow the following steps defined by MicroProfile Working
 Group to perform a final release
@@ -146,18 +146,17 @@ Group to perform a final release
         which you would like to pull artifacts during the build
 
     1.  Example:
-        <https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1384/,https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1385/>
+        <https://repo.eclipse.org/service/rest/repository/browse/microprofile-config-maven2-staging/org/eclipse/microprofile/microprofile-config/4.x,hhttps://repo.eclipse.org/service/rest/repository/browse/microprofile-fault-tolerance-maven2-staging/org/eclipse/microprofile/microprofile-fault-tolerance/x.x/>
 3.  Once the build succeeds...
     1.  (recommended) Smoke test the release by building a project that
         depends on it. To do this, you'll need to temporarily add the
         staging repository for the release to that projects repositories
         in the pom. The staging repository URL can be found in the
         Sonatype Nexus Repository Manager, it will have a URL like
-        [`https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1126`](https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1126),
+        [`https://repo.eclipse.org/service/rest/repository/browse/microprofile-config-maven2-staging/org/eclipse/microprofile/microprofile-config/x.x`),
         though this URL will be different for each release.
-        -   Login to [Sonatype](https://oss.sonatype.org/). On the left
-            hand side, select \[Staging Repositories\].
-        -   On that tab, search for "org.eclipse.microprofile".
+        -   Login to [Eclipse staging site](https://repo.eclipse.org/service/rest/repository/browse/<your project repo name>-maven2-staging). 
+        -   Click on the version and find the artifacts under that version.
     2.  (recommended) Update the Build Information for your Jenkins job
         to make it more identifiable
         -   DisplayName and Description
