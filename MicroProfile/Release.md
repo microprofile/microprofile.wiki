@@ -200,7 +200,7 @@ Group to perform a final release
         login with your Eclipse ID, and select *Build with Parameters*.
         This job moves the release artifacts from staging dir
         <https://download.eclipse.org/microprofile/staging/> to
-        microprofile dir (https://download.eclipse.org/microprofile/).
+        microprofile dir (https://download.eclipse.org/microprofile/). It also releases the artifacts to maven central.
         -   Release - The release you have built in the previous step.
             For example, 2.0
         -   Module - Select the repository you are attempting to build.
