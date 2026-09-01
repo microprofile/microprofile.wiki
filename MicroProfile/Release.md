@@ -73,7 +73,7 @@ The following step 1, 2 and 3 must be followed.
         staging repository for the release to that projects repositories
         in the pom. The staging repository URL can be found in the
         Sonatype Nexus Repository Manager, it will have a URL like
-        [`https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1126`](https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1126),
+        [`Example: https://repo.eclipse.org/service/rest/repository/browse/microprofile-config-maven2-staging/org/eclipse/microprofile/microprofile-config/4.x,hhttps://repo.eclipse.org/service/rest/repository/browse/microprofile-fault-tolerance-maven2-staging/org/eclipse/microprofile/microprofile-fault-tolerance/x.x/),
         though this URL will be different for each release.
     2.  **[No longer needed] **Release the staging repository to Maven central
         -   Login to [Sonatype](https://oss.sonatype.org/). On the left
@@ -93,7 +93,7 @@ The following step 1, 2 and 3 must be followed.
         login with your Eclipse ID, and select *Build with Parameters*.
         This job moves the release artifacts from staging dir
         <https://download.eclipse.org/microprofile/staging/> to
-        microprofile dir (https://download.eclipse.org/microprofile/).
+        microprofile dir (https://download.eclipse.org/microprofile/). It also pushes artifacts to the maven central.
         -   Release - The release you have built in the previous step.
             For example, 2.0-RC1
         -   Module - Select the repository you are attempting to build.
