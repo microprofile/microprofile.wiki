@@ -75,20 +75,11 @@ The following step 1, 2 and 3 must be followed.
         Sonatype Nexus Repository Manager, it will have a URL like
         [`Example: https://repo.eclipse.org/service/rest/repository/browse/microprofile-config-maven2-staging/org/eclipse/microprofile/microprofile-config/4.x,hhttps://repo.eclipse.org/service/rest/repository/browse/microprofile-fault-tolerance-maven2-staging/org/eclipse/microprofile/microprofile-fault-tolerance/x.x/),
         though this URL will be different for each release.
-    2.  **[No longer needed] **Release the staging repository to Maven central
-        -   Login to [Sonatype](https://oss.sonatype.org/). On the left
-            hand side, select \[Staging Repositories\].
-        -   On that tab, search for "org.eclipse.microprofile".
-        -   Select the appropriate staging repositories and select the
-            "Release" action along the top action bar.
-        -   Leave the default action to drop the staging repositories
-            after completing this action and click \[Submit\]. Once
-            complete, it usually takes around 10 minutes (but can take
-            longer) to sync the release across Maven Central's CDN.
-    3.  (recommended) Update the Build Information for your Jenkins job
+    
+    2.  (recommended) Update the Build Information for your Jenkins job
         to make it more identifiable
         -   DisplayName and Description
-    4.  Post Release process. Go to [MicroProfile Post-Release Jenkins
+    3.  Post Release process. Go to [MicroProfile Post-Release Jenkins
         job](https://ci.eclipse.org/microprofile/view/Release/job/MicroProfile%20Post-Release/),
         login with your Eclipse ID, and select *Build with Parameters*.
         This job moves the release artifacts from staging dir
@@ -100,7 +91,7 @@ The following step 1, 2 and 3 must be followed.
             If your repo is not listed, you will need to modify the
             configuration in the [microprofile-parent
             repo](https://github.com/eclipse/microprofile-parent).
-    5.  Go to Github releases page and add links to javadoc,
+    4.  Go to Github releases page and add links to javadoc,
         specification documents (html, pdf) and add release description
         (click
         [here](https://github.com/eclipse/microprofile-fault-tolerance/releases)
