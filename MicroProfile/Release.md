@@ -53,7 +53,7 @@ The following step 1, 2 and 3 must be followed.
         which you would like to pull artifacts during the build
 
     1.  Example:
-        <https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1384/,https://oss.sonatype.org/content/repositories/orgeclipsemicroprofile-1385/>
+        <Example: https://repo.eclipse.org/service/rest/repository/browse/microprofile-config-maven2-staging/org/eclipse/microprofile/microprofile-config/4.x,hhttps://repo.eclipse.org/service/rest/repository/browse/microprofile-fault-tolerance-maven2-staging/org/eclipse/microprofile/microprofile-fault-tolerance/x.x/>
 3.  If this is your first Jenkins build for your component, you may need
     to debug your configuration to get a successful build. You may need
     to examine your build/console output and you may need to adjust your
