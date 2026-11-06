@@ -7,7 +7,7 @@ The following step 1, 2 and 3 must be followed.
 1.  Create Component Release Record to document what release you are
     planning to perform (See
     [here](https://projects.eclipse.org/projects/technology.microprofile/releases/config-2.0)
-    for Config 2.0 Release Record)
+    for Config 2.0 Release Record. Choose a future date when you think the release will be completed. It does not matter much.)
 
 2. A Plan Review has been created under the [MicroProfile WG
     repo](https://github.com/microprofile/microprofile-wg) (see [an
