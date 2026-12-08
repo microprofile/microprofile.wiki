@@ -11,7 +11,7 @@ release:
 
 2.  After the certification issue is accepted, file a Marketing GitHub
     issue
-    [1](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=Announcement&template=Compatible+Implementations+Announcement.md&title=%5BCompatible+Implementations+Announcement%5D+Product+Name%2C+Version+)
+    [Git Ticket](https://github.com/eclipse/microprofile-marketing/issues/new?assignees=&labels=Announcement&template=Compatible+Implementations+Announcement.md&title=%5BCompatible+Implementations+Announcement%5D+Product+Name%2C+Version+)
     with the label of *Compatibility* using the issue template named
     **New Compatible Implementations To be Added**.
 
